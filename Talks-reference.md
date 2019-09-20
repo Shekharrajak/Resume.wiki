@@ -1,3 +1,5 @@
+[Talks related to daru-view](https://github.com/SciRuby/daru-view/wiki)
+
 [https://speakerdeck.com/v0dro](https://speakerdeck.com/v0dro)
 
 [http://jumpstartlab.com/news/archives/2014/02/15/prototypical-conference-talks](http://jumpstartlab.com/news/archives/2014/02/15/prototypical-conference-talks)
